@@ -46,7 +46,7 @@ Power BI, Power Query (data cleaning), DAX (measures), Excel
 
 ##Links
 
-[Full PDF report] (dashboard.pdf) [Video walkthrough] (YOUR_YOUTUBE_LINK)
+[Full PDF report] (https://drive.google.com/file/d/11MkD-vwDBmH0-BW_B1XUQMpxQ5--8_FE/view?usp=drivesdk)
 
 ## Author
 
