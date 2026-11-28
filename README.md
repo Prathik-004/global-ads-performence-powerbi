@@ -30,6 +30,7 @@ Power BI, Power Query (data cleaning), DAX (measures), Excel
 
 ## Dashboard Preview
 [Dashboard overview](https://res.cloudinary.com/scjbxwok/image/upload/f_auto,q_auto/1000091227)
+
 [Where to optimize](https://res.cloudinary.com/scjbxwok/image/upload/f_auto,q_auto/1000091226)
 
 ## Key Insights
