@@ -20,8 +20,8 @@ Power BI, Power Query (data cleaning), DAX (measures), Excel
 3. Designed a two-page interactive dashboard with filters for platform, country, industry and month
 
 ## Dashboard Preview
-![Dashboard overview](Global_Ads_Performance_Dashboard-images-0.jpg)
-![Where to optimize](Global_Ads_Performance_Dashboard-images-1.jpg)
+![Dashboard overview](1000091226.jpg)
+![Where to optimize](1000091226.jpg)
 
 ## Key Metrics
 | Spend | Revenue | ROAS | CPA | CPC | CTR | Conversions |
