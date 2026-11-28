@@ -4,7 +4,7 @@
 
 A Power BI dashboard analysing advertising performance across Google, Meta and TikTok to find which platform gives the best return.
 
-##? Business Problem
+## Business Problem
 
 Which platforms and campaigns deliver the best results for the ad spend, and where should the budget go?
 
@@ -28,6 +28,10 @@ Power BI, Power Query (data cleaning), DAX (measures), Excel
 
 3. Designed an interactive dashboard with filters by platform, country and date
 
+## Dashboard Preview
+[Dashboard overview](https://res.cloudinary.com/scjbxwok/image/upload/f_auto,q_auto/1000091227)
+[Where to optimize](https://res.cloudinary.com/scjbxwok/image/upload/f_auto,q_auto/1000091226)
+
 ## Key Insights
 
 - Insight 1: (e.g. Platform X had the highest ROAS)
@@ -36,7 +40,7 @@ Power BI, Power Query (data cleaning), DAX (measures), Excel
 
 - Insight 3:
 
-##✓ Recommendations
+## Recommendations
 
 - Recommendation 1
 
